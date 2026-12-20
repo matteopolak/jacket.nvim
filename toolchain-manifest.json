@@ -1,11 +1,11 @@
 {
-  "version": "0.46.1",
+  "version": "0.47.0",
   "sha256": {
-    "jacket-linux-arm64.tar.gz": "3c04090f660a1b649b24b32c7089b2e288e0d53c92aa78f9b305db4ab40865e4",
-    "jacket-linux-x64.tar.gz": "b442f836a484ce153de23fa980b4797cf4c9ff5c48ed703bc3cdc54f1252cddd",
-    "jacket-macos-arm64.tar.gz": "74b60b15ed385b96ce1f5c9f67ea122f04dc960a0a53dfeddf71c935b9509058",
-    "jacket-macos-x64.tar.gz": "9c682e3b17c804204b4b01730c71e5f96a9d50a951882bf26cb99690d23bc4e4",
-    "jacket-windows-arm64.zip": "5bd48083d85705f1451f17898dc2d700104959e480706fbb490d26f4063241ea",
-    "jacket-windows-x64.zip": "7998b8cb34d353027ed805f5c9e97311c4bf1c497deff22891ee9461033d774f"
+    "jacket-linux-arm64.tar.gz": "f5d45ebc6a5d497b50bf307575c1241c8baf943fb9a3fa0e5ecd870b53cc8ec6",
+    "jacket-linux-x64.tar.gz": "4971766baa0892e6d9f41ae96a72f471f4b2ccb919127f4ef1904e92ec9ecff5",
+    "jacket-macos-arm64.tar.gz": "fc95233a2696aed0f152a703b701da71dc8f999e2add46220be486ced8848885",
+    "jacket-macos-x64.tar.gz": "4488e3cc07294c0747a3289d91ff7b5b8836ab8c5fecb6295aa1e1d4a83238ee",
+    "jacket-windows-arm64.zip": "3584c03e172a04e55407514d2e2a3a295517050a6e113374f2db6a661db8d3da",
+    "jacket-windows-x64.zip": "1309e9a43a5e646160333d794ab27c8b655b58586dd54e74f61af0a3c299e61a"
   }
 }
